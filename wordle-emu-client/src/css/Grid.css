@@ -1,0 +1,28 @@
+.line {
+    display:flex;
+}
+
+.tile {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-transform: uppercase;
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin: .25rem;
+    height: 60px;
+    width: 60px;
+    border: 1px solid black
+}
+
+.correct {
+    background-color: #B7E5B5;
+}
+
+.close {
+    background-color: #FAEC9C;
+}
+
+.incorrect {
+    background-color: #D3D3D3;
+}

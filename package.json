@@ -1,0 +1,12 @@
+{
+  "name": "wordle-emulator",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently \"npm run dev --prefix server\" \"npm run dev --prefix wordle-emu-client\"",
+    "dev:server": "npm run dev --prefix server",
+    "dev:client": "npm run dev --prefix wordle-emu-client"
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.0"
+  }
+}
